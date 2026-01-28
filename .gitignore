@@ -1,0 +1,17 @@
+# General
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+.env
+.vscode/
+
+# Virtual Environment
+amb/
+.amb/
+venv/
+env/
